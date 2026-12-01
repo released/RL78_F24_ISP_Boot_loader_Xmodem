@@ -1,0 +1,4 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+/DefaultBuild/boot0000_1FFF.hex -text
+/docs/PROJECT_GUIDE.pdf -text
