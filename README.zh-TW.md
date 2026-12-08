@@ -60,7 +60,7 @@ App release／IRQ 設定由配對的 [App 專案](https://github.com/released/RL
 
 以 CS+ 與已安裝的 CC-RL toolchain 開啟 `RL78_F24_ISP_Boot_loader_Xmodem.mtpj`，執行 **Build／Rebuild**。
 
-專案鉤子會產生並檢查所選映像。[`build.ps1`](build.ps1) 是選用的命令列入口。
+CS+ 既有工程 hooks 會自動產生並檢查所選映像。
 
 | DefaultBuild 內的檔案 | 用途 |
 | --- | --- |
